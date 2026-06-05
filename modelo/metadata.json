@@ -1,0 +1,66 @@
+{
+  "versao": "v1",
+  "modelo": "LightGBM",
+  "random_state": 42,
+  "cortes_idade": [
+    0,
+    31.0,
+    36.0,
+    42.0,
+    51.0,
+    200
+  ],
+  "num_cols": [
+    "age",
+    "balance",
+    "day",
+    "campaign",
+    "pdays",
+    "previous"
+  ],
+  "cat_cols": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "poutcome"
+  ],
+  "colunas_modelo": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "poutcome",
+    "faixa_idade",
+    "mes_x_poutcome",
+    "age",
+    "balance",
+    "day",
+    "campaign",
+    "pdays",
+    "previous",
+    "contatado_antes"
+  ],
+  "hiperparametros": {
+    "n_estimators": 500,
+    "learning_rate": 0.02,
+    "num_leaves": 31,
+    "max_depth": -1,
+    "subsample": 1.0,
+    "colsample_bytree": 0.8
+  },
+  "metricas_teste": {
+    "auc_roc": 0.8079,
+    "auc_pr": 0.4752,
+    "f1": 0.469
+  },
+  "observacao": "Variavel 'duration' removida por vazamento de dados."
+}

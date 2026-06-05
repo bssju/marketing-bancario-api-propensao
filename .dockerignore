@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+bank-full.csv
+predicoes.jsonl
+mlruns/
+.git/
