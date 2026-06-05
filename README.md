@@ -4,6 +4,13 @@ Coloca em produção o modelo de propensão do projeto de [análise e modelagem]
 
 A entrega cobre os dois modos de uso discutidos no notebook: **inferência em lote** (o uso principal, para gerar periodicamente a fila de prioridade da equipe) e uma **API REST** (para consultas interativas, um cliente ou vários sob demanda).
 
+## Acesso rápido
+
+- **API no ar (documentação interativa):** https://marketing-bancario-api-propensao.onrender.com/docs
+- **Notebook de análise e modelagem:** https://github.com/bssju/marketing-bancario-notebook-propensao
+
+> A API está hospedada em um plano gratuito que hiberna após períodos de inatividade. A primeira chamada pode levar de 30 a 50 segundos para responder enquanto o serviço "acorda"; as seguintes são rápidas.
+
 ---
 
 ## O que esta API resolve
